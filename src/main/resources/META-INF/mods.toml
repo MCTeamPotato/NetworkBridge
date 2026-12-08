@@ -1,0 +1,16 @@
+modLoader = "javafml"
+loaderVersion = "[36,)"
+#issueTrackerURL = ""
+license = "LGPL-v3"
+
+[[mods]]
+modId = "networkbridge"
+version = "${version}"
+displayName = "NetworkBridge"
+#logoFile = "logo.png"
+authors = "Kasualix"
+#credits = ""
+description = '''
+
+'''
+#logoFile = ""
